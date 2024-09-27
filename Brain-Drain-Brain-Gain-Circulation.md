@@ -13,3 +13,8 @@ La _brain circulation_ si riferisce al ritorno dei migranti qualificati ai loro 
 
 ### Impatti Economici e Conclusioni
 Il documento conclude che, se supportati da istituzioni e politiche adeguate, i paesi d'origine possono beneficiare in modo significativo da questi flussi migratori. I vantaggi includono rimesse, investimenti esteri diretti (FDI) e trasferimenti di conoscenza, che possono contribuire a una crescita sostenibile e a una maggiore integrazione economica globale.
+
+## Documento originale ##
+https://www.knomad.org/sites/default/files/2017-04/KNOMAD%20WP19_Brain%20Drain%20gain%20and%20circulation.pdf
+
+## Bibliografia ##
