@@ -1,0 +1,1 @@
+Talent Wiki è dedicato alla bibliografia ragionata
