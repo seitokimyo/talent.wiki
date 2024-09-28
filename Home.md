@@ -1,4 +1,5 @@
 Talent Wiki è dedicato alla bibliografia ragionata
+[[Elementi|Elementi_Talenti]]
 
 Per il momento questo è un elenco di articoli interessanti, piano piano verranno catagorizzati, quindi smistati ad apposite pagine e qui rimmarrà l'indice
 
