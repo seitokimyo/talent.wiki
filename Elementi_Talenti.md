@@ -2,6 +2,7 @@
 
 ### Politiche regionali 
 Quali sono le politiche più efficaci per attrarre e trattenere i talenti nelle diverse regioni?
+
 ### Casi di successo
 Quali regioni si sono distinte per le loro iniziative e quali sono i fattori che hanno contribuito al loro successo?
 ###Sfide e ostacoli
